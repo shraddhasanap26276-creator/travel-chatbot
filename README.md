@@ -1,5 +1,5 @@
 # ✈️ Travel Chatbot
-
+it an bot which provide info about travel
 A Python-based Travel Assistant Chatbot that helps users with travel-related queries like destinations, booking guidance, and recommendations.
 
 ## 🚀 Features
